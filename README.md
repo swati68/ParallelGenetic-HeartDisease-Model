@@ -24,7 +24,7 @@ The original paper used a **PRISM learner + Genetic Algorithm (GA)**, while this
 ---
 
 ## 🧠 Algorithms
-**Algorithm for Level One:**
+**Algorithm for Level One:**  
 *a. Phase One*  
 In phase one, the dataset is provided to DATA_SPLITTER function for splitting the dataset into training and testing sets and then this dataset is given to the decision tree functions to train it. The output of this phase will give us the best ratio to split the dataset.
 The algorithm to find the best ratio to split the training and test set can be described as follows:
@@ -48,9 +48,9 @@ The algorithm to find the best training set is as follows:
 4. Call the decision tree to apply the rules and make predictions.
 5. Call the Accuracy () function on the respective test sets.
 6. Compare the accuracy in the master node and store the best accuracy as A_opt and the corresponding training and test set as E_Train_opt and E_Test_opt.
-
+  
    
-**Algorithm for Level Two Optimization:**
+**Algorithm for Level Two Optimization:**  
 The testing set is divided in the 15:85 ratio into T1 and T2. T1 and rule set generated is given as input to the genetic algorithm for optimizing the rule set and finally using T2, accuracy is tested.
 The algorithm for applying the Genetic Algorithm is as described below:
 1. The master process will decide the two fittest rules of the decision tree using the fitness function.
@@ -67,10 +67,11 @@ The algorithm for applying the Genetic Algorithm is as described below:
 ---
 
 ## 📊 Results
-      Model	                     Accuracy
-PRISM + GA (Original)	            ~83%
-Decision Tree + GA	              ~87%
-Decision Tree + PGA	              ~91%
+| Model | Accuracy |
+| --- | --- |
+| PRISM + GA (Original) | ~83% |
+| Decision Tree + GA | ~87% |
+| Decision Tree + PGA | ~91% |
 
 - Parallel execution reduces training time by 40–60% on multicore systems.
 
