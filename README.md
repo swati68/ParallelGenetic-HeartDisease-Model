@@ -25,7 +25,7 @@ The original paper used a **PRISM learner + Genetic Algorithm (GA)**, while this
 
 ## 🧠 Algorithms
 **Algorithm for Level One:**
-*a. Phase One*
+*a. Phase One*  
 In phase one, the dataset is provided to DATA_SPLITTER function for splitting the dataset into training and testing sets and then this dataset is given to the decision tree functions to train it. The output of this phase will give us the best ratio to split the dataset.
 The algorithm to find the best ratio to split the training and test set can be described as follows:
 1. Create processes pi to (n-1) where 0 is the root process.
@@ -38,7 +38,7 @@ The algorithm to find the best ratio to split the training and test set can be d
 8. Apply the Accuracy () function on the testing set and the generated predictions, where Accuracy () is also a user-defined function.
 9. Using the master process, compare the different accuracies, and save the proportion that gives the maximum as m and n where m is the train ratio and n is the test.
     
-*b. Phase Two*
+*b. Phase Two*  
 This algorithm is given input as the best ratio and it splits the dataset in this ratio using different rows at each process. The resulting dataset is given as an input to the decision tree function in order to find accuracy of prediction.
 The dataset which gives the best accuracy along with the generated rule set is taken as output of this phase.
 The algorithm to find the best training set is as follows:
